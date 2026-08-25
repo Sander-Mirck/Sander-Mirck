@@ -28,7 +28,7 @@
 - High School student from the Netherlands. Building stuff after homework, not for a job yet
 - Main obsession right now: running LLMs locally instead of paying for APIs
 - I don't maintain big projects. Most of my repos are experiments, dotfiles, and notes to my future self
-- Former NixOS rabbit hole survivor, now on Debian 13. Still use Nix for dev shells because it just works
+- **NixOS** rabbit hole survivor – back on it, and this time it's for good. Full system config as code
 
 ### 🔧 Playing with
 
@@ -41,7 +41,7 @@
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
 
 **Homelab base**<br/>
-<img src="https://img.shields.io/badge/Debian%2013-A81D33?style=flat-square&logo=debian&logoColor=white"/>
+<img src="https://img.shields.io/badge/NixOS-5277C3?style=flat-square&logo=nixos&logoColor=white"/>
 <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
 <img src="https://img.shields.io/badge/Nix-5277C3?style=flat-square&logo=nixos&logoColor=white"/>
 
@@ -50,7 +50,7 @@
 ### 🌱 Currently
 
 - 🧠 **Breaking local models** — trying to get decent RAG working on a single GPU without it melting
-- 🏠 **Homelab on a budget** — self-hosting everything I can on Debian, documenting what works and what doesn't
+- 🏠 **Homelab on a budget** — self‑hosting everything I can on NixOS, documenting what works and what doesn't
 - 📓 **Learning log** — pushing small scripts and configs instead of polished apps. School comes first, so no promises on maintenance
 
 ### 📊 GitHub

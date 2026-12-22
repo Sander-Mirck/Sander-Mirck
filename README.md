@@ -9,5 +9,3 @@ Repos here are experiments, dotfiles and config, not polished projects.
 - NixOS / Nix
 - Local LLMs: Ollama, llama.cpp
 - Python, Docker
-
-[sandermirck.nl.eu.org](https://sandermirck.nl.eu.org)
